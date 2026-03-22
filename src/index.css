@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+.blockbtn {
+  padding: 6px;
+  background-color: rgba(240, 54, 54, 0.966);
+  color: white;
+  border-radius: 5px;
+}
+.unblockbtn {
+  padding: 6px;
+  background-color: rgba(91, 240, 54, 0.966);
+  color: white;
+  border-radius: 5px;
+}
+.blockicon {
+  font-size: 21px;
+}
+.unblockicon {
+  font-size: 21px;
+}
+.deletebtn {
+  background-color: red;
+  color: white;
+  padding: 6px;
+  font-size: 22px;
+  margin-left: 5px;
+  border-radius: 5px;
+}
+.deletebtn:hover {
+  background-color: white;
+  color: red;
+  transition: 0.2s;
+}
+.editorUrl {
+  width: 150px;
+  background-color: rgb(235, 231, 227);
+  padding: 8px;
+  border-radius: 7px;
+}
+.viewbtn {
+  padding: 6px;
+  background-color: rgb(238, 201, 38);
+  color: white;
+  margin: 0 5px;
+  border-radius: 5px;
+  font-size: 22px;
+}
+.viewbtn:hover {
+  background-color: white;
+  color: rgb(224, 157, 10);
+  transition: 0.2s;
+}
+
+.editbtn {
+  padding: 6px;
+  background-color: rgba(54, 156, 240, 0.966);
+  color: white;
+  border-radius: 5px;
+  font-size: 22px;
+}
+.editbtn:hover {
+  background-color: white;
+  color: rgb(10, 100, 236);
+  transition: 0.2s;
+}
+
+.ck-editor__editable {
+  max-height: 300px;
+}
+.teal {
+  background: #da4c39;
+  color: #fff;
+}
+
+.ant-table-row {
+  border-radius: 10px;
+}
+
+/* tr:hover {
+  background: #79d4f3 !important;
+  color: #ffffff;
+} */
+
+.ant-table-tbody > tr.ant-table-row:hover > td {
+  background: none !important;
+}
+
+.gray {
+  background: white;
+}
+
+.img-preview {
+  width: 70px;
+  height: 70px;
+  border-radius: 15px;
+}
+
+.singleImage {
+  position: relative;
+  width: fit-content;
+  margin-right: 14px;
+  margin-bottom: 10px;
+}
+.preview {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0 10px;
+  margin-top: 20px;
+}
+.delete-btn {
+  font-weight: bold !important;
+  padding: 3px;
+  color: red;
+  background-color: #fff;
+  border-radius: 50%;
+  display: flex;
+  position: absolute;
+  right: -8px;
+  top: -8px;
+  border: 2px solid #717171;
+}
+.form-group .customImageInput {
+  color: transparent;
+  opacity: 1;
+  height: 70px;
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+.customImageInput::before {
+  content: "+";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: #fff;
+  background: #717171;
+  border-radius: 15px;
+  /* box-shadow: 2px 2px 4px #00000061; */
+  /* padding: 7px 8px; */
+  outline: none !important;
+  white-space: nowrap;
+  font-weight: 700;
+  font-family: roboto;
+  width: 100%;
+  height: 100%;
+  /* margin: 8px auto; */
+  margin-top: 0px;
+  text-align: center;
+  cursor: pointer;
+}
+.line {
+  width: 200px;
+  height: 2px;
+  background-color: red;
+  position: absolute;
+  top: 23%;
+}
+
+.notificationBtn {
+  border-radius: 50px;
+  margin-bottom: 10px;
+  background-color: rgb(23 139 206);
+  color: white;
+  padding: 5px 14px;
+  font-weight: 500;
+}
+.seeDet {
+  color: rgba(54, 156, 240, 0.966);
+  border-bottom: 1px solid rgba(54, 156, 240, 0.966);
+  margin-right: 10px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 1px grey;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: lightgray;
+  border-radius: 10px;
+}
+
+.customDatePicker {
+  border: 1.2px solid rgb(194, 202, 207);
+  padding: 7px 11px;
+  border-radius: 5px;
+  width: 270px;
+  font-size: 15px;
+  font-weight: 400;
+}
+.react-datepicker__input-container{
+  width: auto !important;
+}
